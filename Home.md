@@ -1,7 +1,9 @@
-## Fiori for iOS ARKit
+## Fiori for iOS AR
 
-This project is a SwiftUI implementation of the SAP Fiori for iOS ARKit, and is meant to leverage the Augmented Reality capabilities from the frameworks provided by Apple for various Enterprise use cases. There is currently support for ARCards.
+The wiki provides further documentation, e.g. migration guides, links to community blog posts, etc.
 
-### ARCards
+### Blog Posts
 
-The AR Cards use case is essentially annotations represented by a marker in the real world that correspond to data displayed in a card with an optional action. There is a one to one mapping of markers to cards. After creation of a scene in reality composer and the data that's associated with those positions, they can be loaded into the content view. Supports Image and Object anchors.
+- [Building modern business ARKit ready iOS apps with SAP Fiori for iOS AR](https://blogs.sap.com/2021/07/19/building-modern-business-arkit-ready-ios-apps-with-sap-fiori-for-ios-arkit/)
+- [Breakdown of Apple’s Augmented Reality iOS frameworks and tools](https://blogs.sap.com/2021/08/10/breakdown-of-apples-augmented-reality-ios-frameworks-and-tools/)
+- [Annotation Loading Strategies with Fiori for iOS AR](https://blogs.sap.com/2021/08/26/annotation-loading-strategies-with-fiori-for-ios-arkit/)
