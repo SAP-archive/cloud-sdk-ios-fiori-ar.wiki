@@ -1,4 +1,4 @@
-### Fiori for iOS ARKit terms
+### Fiori for iOS AR terms
 
 * **ScreenAnnotation** – Umbrella term for Card, Marker, and internal data  
 * **Card** – General term for the Card and it’s Data  
