@@ -11,6 +11,10 @@ The following highlights the most important changes which help you transitioning
 - `ARAnnotationsView` initialization parameter `image` was renamed to `guideImage` and its type changed from a `Image` to `UIImage`.
 - Struct `DecodableCardItem` was renamed to `CodableCardItem` as it conforms to `Codable` nowadays.
 - Function `ARAnnotationViewModel.load(loadingStrategy)` can throw now and requires to be marked with `try`.
+- Several changes to `CardItemModel` protocol
+  - New optional properties, i.e. `actionContentURL` and `position`
+  - Renamed property: `descriptionText_` was renamed to `subtitle_`
+  - Changed data type for properties, i.e type of `detailImage_` was changed from `Image?` to `Data?`, type of `icon_` was changed from `Image?` to `String?` 
 
 ## Example
 
